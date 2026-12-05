@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generatedAt": "2026-12-04T20:28:35.576Z",
-    "snapshotAt": "2026-12-04T20:00:06.450Z",
+    "generatedAt": "2026-12-05T05:24:54.056Z",
+    "snapshotAt": "2026-12-05T04:57:42.232Z",
     "source": "https://auctions.moj.gov.jo/AuctionsList.aspx",
     "isSeed": false,
-    "pagesScraped": 12,
-    "totalCaptured": 120,
+    "pagesScraped": 21,
+    "totalCaptured": 210,
     "activeCount": 75,
-    "withPhotos": 1,
-    "withReport": 1,
+    "withPhotos": 0,
+    "withReport": 0,
     "withAnnouncement": 0
   },
   "auctions": [
@@ -46,29 +46,14 @@
       "issue": "20370",
       "bids": 0,
       "status": "live",
-      "photos": [
-        "/car-images/53714/photos/1.jpg",
-        "/car-images/53714/photos/2.jpg"
-      ],
-      "report": [
-        "/car-images/53714/report/1.jpg",
-        "/car-images/53714/report/2.jpg",
-        "/car-images/53714/report/3.jpg",
-        "/car-images/53714/report/4.jpg",
-        "/car-images/53714/report/5.jpg",
-        "/car-images/53714/report/6.jpg",
-        "/car-images/53714/report/7.jpg",
-        "/car-images/53714/report/8.jpg"
-      ],
+      "photos": [],
+      "report": [],
       "announcement": [],
-      "images": [
-        "/car-images/53714/photos/1.jpg",
-        "/car-images/53714/photos/2.jpg"
-      ],
-      "hasPhotos": true,
-      "hasReport": true,
+      "images": [],
+      "hasPhotos": false,
+      "hasReport": false,
       "hasAnnouncement": false,
-      "hasImages": true
+      "hasImages": false
     },
     {
       "id": "49624",
@@ -274,7 +259,7 @@
       "officialStatus": "قيد التنفيذ",
       "newspaper": "جريدة الغد",
       "issue": "1111",
-      "bids": 2,
+      "bids": 3,
       "status": "live",
       "photos": [],
       "report": [],
