@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-17T18:02:44.057Z",
-    "snapshotAt": "2026-12-17T17:43:26.901Z",
+    "generatedAt": "2026-12-17T21:54:43.415Z",
+    "snapshotAt": "2026-12-17T21:35:27.613Z",
     "source": "https://auctions.moj.gov.jo/AuctionsList.aspx",
     "isSeed": false,
     "pagesScraped": 21,
@@ -733,7 +733,7 @@
       "newspaper": "جريدة الرأي",
       "issue": "20378",
       "bids": 0,
-      "status": "upcoming",
+      "status": "live",
       "photos": [],
       "report": [],
       "announcement": [],
@@ -1593,7 +1593,7 @@
       "newspaper": "الجريدة الرسمية",
       "issue": "0",
       "bids": 0,
-      "status": "upcoming",
+      "status": "live",
       "photos": [],
       "report": [],
       "announcement": [],
