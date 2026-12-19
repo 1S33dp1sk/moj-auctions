@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-18T21:42:50.311Z",
-    "snapshotAt": "2026-12-18T21:23:48.378Z",
+    "generatedAt": "2026-12-19T03:13:43.078Z",
+    "snapshotAt": "2026-12-19T02:54:34.182Z",
     "source": "https://auctions.moj.gov.jo/AuctionsList.aspx",
     "isSeed": false,
     "pagesScraped": 21,
@@ -990,7 +990,7 @@
       "officialStatus": "قيد التنفيذ",
       "newspaper": "جريدة الغد",
       "issue": "7997",
-      "bids": 0,
+      "bids": 1,
       "status": "live",
       "photos": [],
       "report": [],
