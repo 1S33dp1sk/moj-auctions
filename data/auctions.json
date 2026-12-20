@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-19T20:59:36.692Z",
-    "snapshotAt": "2026-12-19T20:39:55.022Z",
+    "generatedAt": "2026-12-20T02:59:30.361Z",
+    "snapshotAt": "2026-12-20T02:39:43.107Z",
     "source": "https://auctions.moj.gov.jo/AuctionsList.aspx",
     "isSeed": false,
     "pagesScraped": 21,
@@ -130,7 +130,7 @@
       "officialStatus": "قيد التنفيذ",
       "newspaper": "جريدة الرأي",
       "issue": "20371",
-      "bids": 6,
+      "bids": 7,
       "status": "live",
       "photos": [],
       "report": [],
