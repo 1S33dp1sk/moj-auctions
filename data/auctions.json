@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generatedAt": "2026-12-24T22:42:54.294Z",
-    "snapshotAt": "2026-12-24T22:17:52.768Z",
+    "generatedAt": "2026-12-25T04:06:03.938Z",
+    "snapshotAt": "2026-12-25T03:41:26.761Z",
     "source": "https://auctions.moj.gov.jo/AuctionsList.aspx",
     "isSeed": false,
-    "pagesScraped": 20,
-    "totalCaptured": 200,
+    "pagesScraped": 21,
+    "totalCaptured": 210,
     "activeCount": 67,
     "withPhotos": 0,
     "withReport": 0,
